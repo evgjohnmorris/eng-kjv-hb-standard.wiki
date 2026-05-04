@@ -25,6 +25,14 @@ The King James Version of the Bible was originally published in 1611, but the te
 
 In the digital age, biblical texts were frequently digitized in ad-hoc, inconsistent formats. Developers and data scientists often faced "data friction" when attempting to ingest biblical texts due to irregular character encodings, truncated verses, and inconsistent structural paradigms. The `eng-kjv-hb-standard` project was initiated to create a single, canonical repository that adhered to strict software engineering and data science principles, eliminating the need for secondary parsers or text cleaning.
 
+## Direct Downloads
+
+To ensure immediate accessibility without needing to clone the repository, the three foundational datasets can be downloaded directly from this Wiki:
+
+* [Relational Database (.db)](./ENG-KJV-HB-STANDARD.db)
+* [Tabular Data (.csv)](./ENG-KJV-HB-STANDARD.csv)
+* [Plaintext (.txt)](./ENG-KJV-HB-STANDARD.txt)
+
 ## Architecture and Core Formats
 
 To ensure maximum utility without unnecessary bloat, the archive was streamlined from a highly fragmented multi-format ecosystem into a core triplet of foundational data structures. This triad allows for maximum interoperability across all computational domains.
